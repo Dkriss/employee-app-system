@@ -1,0 +1,234 @@
+<style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+        }
+
+        /*  TOP BAR */
+        .topbar {
+            background: #ffffff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+            margin-right: 20px;
+        }
+
+        .search-wrapper {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .search-box {
+            position: relative;
+            width: 400px;
+        }
+
+.search-box input:focus {
+    outline: none;
+    border-color: #f37021;
+}
+
+.search-box input:focus + span {
+    color: #f37021;
+}
+
+
+        .search-box input {
+            width: 100%;
+            padding: 8px 28px 8px 10px; 
+            font-size: 14px;
+            border: 1px solid #999;
+            border-radius: 3px;
+            box-sizing: border-box;   
+        }
+
+
+        .search-box span {
+            position: absolute;
+            right: 8px;              
+            top: 50%;
+            transform: translateY(-50%);
+            color: #666;
+            font-size: 14px;
+            pointer-events: none;   
+        }
+
+
+.home-icon {
+    background: #2f2f2f;  
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.home-icon:hover {
+    background: #f37021;
+}
+
+
+        /*  NAVBAR */
+        .navbar {
+            background: #2f2f2f;
+            display: flex;
+            padding: 0 20px;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 14px 18px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .nav-link:hover {
+        background: #f37021; /* ORANGE SAAT HOVER */
+        }
+    
+
+    /* TABLE STYLE  */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+}
+
+table th {
+    background: #f37021;
+    color: white;
+    text-align: left;
+    padding: 10px;
+    font-size: 14px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+table tr:hover {
+    background: #f1f1f1;
+}
+
+    /* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #f37021;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.btn:hover {
+    background: #d85f1d;
+}
+
+/* PAGE TITLE */
+.page-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/*  RESPONSIVE  */
+@media (max-width: 768px) {
+    table th, table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .page-title {
+        font-size: 18px;
+    }
+}
+
+
+        /* DROPDOWN */
+        .dropdown {
+            display: none;
+            position: absolute;
+            background: #fff;
+            min-width: 220px;
+            top: 100%;
+            left: 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .dropdown a {
+            display: block;
+            padding: 10px 15px;
+            text-decoration: none;
+            color: #333;
+            font-size: 13px;
+        }
+
+        .dropdown a:hover {
+            background: #f37021;
+            color: #fff;
+        }
+
+        .nav-item:hover .dropdown {
+            display: block;
+        }
+
+        .sub-dropdown {
+            border-top: 1px solid #eee;
+        }
+
+        /* CONTENT */
+        .content {
+            background: #fff;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        /* SMOOTH TRANSITION GLOBAL */
+        .nav-link,
+        .home-icon,
+        .dropdown a,
+        .search-box input,
+        .btn {
+        transition: all 0.2s ease-in-out;
+        }
+
+        table th {
+        position: sticky;
+        top: 0;
+        }
+
+        table td {
+        vertical-align: middle;
+        }
+        .btn:active {
+        transform: scale(0.97);
+        }
+    </style>
